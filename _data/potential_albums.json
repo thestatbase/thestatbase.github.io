@@ -39,6 +39,10 @@
           {
             "week": 12,
             "url": "/assets/charts/2026/StatBase-WR-2026-W12.html"
+          },
+          {
+            "week": 13,
+            "url": "/assets/charts/2026/StatBase-WR-2026-W13.html"
           }
         ]
       }
@@ -84,6 +88,10 @@
           {
             "week": 12,
             "url": "/assets/charts/2026/StatBase-RB-2026-W12.html"
+          },
+          {
+            "week": 13,
+            "url": "/assets/charts/2026/StatBase-RB-2026-W13.html"
           }
         ]
       }
