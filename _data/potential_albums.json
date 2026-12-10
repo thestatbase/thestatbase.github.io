@@ -109,6 +109,10 @@
           {
             "week": 12,
             "url": "/assets/charts/2026/StatBase-TE-2026-W12.html"
+          },
+          {
+            "week": 13,
+            "url": "/assets/charts/2026/StatBase-TE-2026-W13.html"
           }
         ]
       }
