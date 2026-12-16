@@ -43,6 +43,10 @@
           {
             "week": 13,
             "url": "/assets/charts/2026/StatBase-WR-2026-W13.html"
+          },
+          {
+            "week": 14,
+            "url": "/assets/charts/2026/StatBase-WR-2026-W14.html"
           }
         ]
       }
@@ -92,6 +96,10 @@
           {
             "week": 13,
             "url": "/assets/charts/2026/StatBase-RB-2026-W13.html"
+          },
+          {
+            "week": 14,
+            "url": "/assets/charts/2026/StatBase-RB-2026-W14.html"
           }
         ]
       }
@@ -113,6 +121,10 @@
           {
             "week": 13,
             "url": "/assets/charts/2026/StatBase-TE-2026-W13.html"
+          },
+          {
+            "week": 14,
+            "url": "/assets/charts/2026/StatBase-TE-2026-W14.html"
           }
         ]
       }
