@@ -1029,3 +1029,6 @@ pre {
   .archive-launcher h3 { font-size:21px; }
   .archive-launcher p { font-size:12px; }
 }
+
+/* A single featured project remains spacious without stretching its artwork. */
+.project-grid.one-project { grid-template-columns:minmax(0,580px); }

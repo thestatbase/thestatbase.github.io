@@ -1,45 +1,18 @@
 ---
-layout: default
-title: NFL TE Potential Chart
-description: Project overview, methodology, definitions, conclusions, limitations, and the 2026–27 tight end potential chart album.
+layout: null
 permalink: /nfl/te-potential/
-potential_page: true
 ---
-
-<div class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span>/</span> <a href="{{ '/projects/' | relative_url }}">Projects</a> <span>/</span> TE Potential Chart</div>
-<div class="page-header">
-<div class="potential-header-inner">
-<div class="page-category">NFL · Tight Ends</div>
-<h1>NFL Tight End Potential Chart</h1>
-<div class="page-meta">2026–27 season · Data: nflverse</div>
-</div>
-</div>
-<article class="page-content potential-content">
-<details class="article-toc potential-section-nav"><summary>On this page</summary><nav aria-label="On this page"><a href="#overview">Overview</a><a href="#method">Methodology</a><a href="#limitations">Limitations</a><a href="#season-album">2026–27 album</a></nav></details>
-<section class="potential-intro" id="overview">
-<h2>Project Overview and Goal</h2>
-<p>A tight end can receive a large share of his team's passing opportunities without producing the fantasy points that would typically come with that role. The goal of this project was to identify those differences, then determine if they could be used to predict a change in the player's future production.</p>
-<p>I used linear regression to compare a tight end's opportunity with his fantasy points per game in 1 point-per-reception scoring. Players below the league regression line were given positive potential, while players above it were given negative potential. The theory was that players producing less than their opportunity would suggest may improve, while players producing considerably more may decline.</p>
-</section>
-<section class="potential-supported" id="method">
-<h2>Methodology and Definitions</h2>
-<div class="potential-support-layout"><div class="potential-support-copy">
-
-<h3>Opportunity and Production</h3>
-<p>WOPR, or Weighted Opportunity Rating, combines a tight end's target share and air-yards share. Target share measures how many of a team's pass attempts are directed toward the tight end. Air-yards share measures how much of the team's intended receiving distance belongs to him. Combining the two provides a way to evaluate the opportunity the tight end has received, rather than relying only on the yards or touchdowns he has produced.</p>
-<div class="potential-formula">WOPR = 1.5 × target share + 0.7 × air-yards share<br/>Chart X Axis = 100 × WOPR × selected week / recorded player games<br/>Chart Y Axis = full-PPR fantasy points / recorded player games</div>
-<h3>Potential and the Regression Line</h3>
-<p>A least-squares regression line describes the relationship between the opportunity index and current scoring among the plotted tight ends. Potential is the fitted scoring value minus the player's current scoring average, also known as the negative of the player's residual.</p>
-<div class="potential-formula">Potential = fitted PPR per game - current PPR per game</div>
-<p>For example, a tight end averaging 10 points whose position on the line corresponds to 13 would have +3 potential, meaning there is a gap of 3 points between his current production and his expected production based on the league-average regression line.</p>
-</div></div>
-</section>
-<section id="limitations">
-<h2>Conclusions and Limitations</h2>
-<p><strong>It is important to note the following limitations with this project:</strong></p>
-<p>This model has not been forward tested yet for tight ends, though its wide-receiver counterpart shows promising potential for the concept to be successfully applied to tight ends as well. The chart cannot fully account for injuries, changes in quarterback play, or changes in a player's role. The fitted line describes scoring and opportunity from the same period, so a large gap is not proof that the gap will disappear. </p>
-
-</section>
-<p class="potential-archive-note">Browse all WR, RB, and TE seasons in the <a href="{{ '/charts/' | relative_url }}">Potential Chart Archive</a>.</p>
-{% include potential-album.html position='TE' %}
-</article>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Player Potential in the NFL · The StatBase</title>
+  <link rel="canonical" href="{{ '/nfl/player-potential/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/nfl/player-potential/' | relative_url }}#te">
+</head>
+<body>
+  <p>The position-specific chart article is now part of <a href="{{ '/nfl/player-potential/' | relative_url }}#te">Player Potential in the NFL</a>.</p>
+</body>
+</html>

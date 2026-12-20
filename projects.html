@@ -1,13 +1,14 @@
 ---
 layout: default
 title: All Projects
-description: "Published StatBase research projects: the NFL WR, RB, and TE Potential Charts."
+description: "Published StatBase research projects, including Player Potential in the NFL."
 permalink: /projects/
 ---
 <section class="projects-hero">
   <p class="projects-eyebrow">The StatBase</p>
   <h1>All Projects</h1>
-  <p class="projects-hero-sub">{% if site.show_unpublished_projects %}All 10 projects · Local draft preview{% else %}NFL &middot; 3 published projects{% endif %}</p>
+  {% assign published_projects = site.data.projects | where: "sport", "nfl" %}
+  <p class="projects-hero-sub">{% if site.show_unpublished_projects %}All {{ site.data.projects.size }} projects · Local draft preview{% else %}NFL &middot; {{ published_projects.size }} published project{% if published_projects.size != 1 %}s{% endif %}{% endif %}</p>
 </section>
 <section class="project-directory" aria-label="Research projects">
   {% include project-grid.html %}

@@ -2,9 +2,10 @@
 {% assign first_season = album.seasons | first %}
 {% assign album_id = include.id | default: 'season-album' %}
 {% assign album_heading_id = album_id | append: '-title' %}
+{% assign album_heading_tag = include.heading_tag | default: 'h2' %}
 {% assign first_chart = first_season.weeks | last %}
 <section class="potential-season-album" id="{{ album_id }}" aria-labelledby="{{ album_heading_id }}">
-  <h2 id="{{ album_heading_id }}">{{ first_season.label }} {{ include.position }} Potential Chart Album</h2>
+  <{{ album_heading_tag }} id="{{ album_heading_id }}">{{ first_season.label }} {{ include.position }} Potential Chart Album</{{ album_heading_tag }}>
   <p>Browse the available weeks, find a player, and choose which names appear on the chart. New weekly charts will join this album as they are published.</p>
   <div class="potential-album" data-potential-album data-position="{{ include.position }}">
     <div class="album-toolbar">

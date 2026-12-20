@@ -10,7 +10,7 @@
   </div>
   {% endif %}
   <p class="sr-only" data-project-status role="status" aria-live="polite"></p>
-  <div class="project-grid{% if visible_projects.size == 2 %} two-projects{% endif %}">
+  <div class="project-grid{% if visible_projects.size == 1 %} one-project{% elsif visible_projects.size == 2 %} two-projects{% endif %}">
     {% for project in visible_projects %}
     <a class="project-card" data-project-sport="{{ project.sport }}" href="{{ project.url | relative_url }}">
       <span class="project-category">{{ project.category | escape }}</span>

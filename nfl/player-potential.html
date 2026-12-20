@@ -1,0 +1,146 @@
+---
+layout: default
+title: Player Potential in the NFL
+description: Weekly fantasy football charts comparing player opportunity and production for wide receivers, running backs, and tight ends, with methodology, year-one results, and chart albums.
+permalink: /nfl/player-potential/
+potential_page: true
+---
+
+<div class="breadcrumb combined-breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> <span>/</span> <a href="{{ '/projects/' | relative_url }}">Projects</a> <span>/</span> Player Potential in the NFL</div>
+<header class="page-header combined-header"><div class="page-category">NFL · Wide Receivers · Running Backs · Tight Ends</div><h1>Player Potential in the NFL</h1><div class="page-meta">2025-26 year-one results · 2026-27 season · Data: nflverse</div><div class="position-labels"><a href="#wr">Wide Receivers</a><a href="#rb">Running Backs</a><a href="#te">Tight Ends</a><a href="#season-album">2026–27 album</a></div></header>
+<div class="combined-grid">
+<details class="combined-toc" open><summary>On this page</summary><nav aria-label="On this page"><a href="#overview">Project Overview and Goal</a><a href="#method">Methodology and Definitions</a><a href="#wr">Wide Receivers</a><a href="#rb">Running Backs</a><a href="#te">Tight Ends</a><a href="#limitations">Conclusions and Limitations</a><a href="#season-album">2026–27 album</a></nav></details>
+<article class="page-content potential-content combined-article">
+<section class="shared-section potential-intro">
+<h2 id="overview">Project Overview and Goal</h2>
+<p>Throughout the NFL season, I publish a series of weekly charts that compare a player's involvement in his team's offense with his current fantasy football production. Each chart uses the statistics recorded up to that week in an effort to determine how sustainable a player's current fantasy production is.</p>
+<p>A player can receive a large share of his team's offensive opportunities without producing the fantasy points that would typically come with that role. The goal of this project was to identify those differences, then determine if they could be used to predict a change in the player's future production over the next three games.</p>
+<p>I began publishing the charts during the 2025-26 season and have continued to publish them throughout the 2026-27 season. The same general concept is used for each position, though the volume-based metric differs depending on how players receive opportunities in the offense.</p>
+</section>
+
+<section class="shared-section potential-supported">
+<h2 id="method">Methodology and Definitions</h2>
+<h3>Opportunity and Production</h3>
+<p>Each point on a chart represents a player at that position. The horizontal axis represents a player's opportunity based on a volume-based index, while the vertical axis represents his fantasy points per game in 1 point-per-reception scoring. The formulas used for each of the charts are shown later in this article.</p>
+<div class="potential-formula">Chart X Axis = position-specific index<br>Chart Y Axis = full-PPR fantasy points / recorded player games</div>
+<h3>Potential and the Regression Line</h3>
+<p>I used linear regression to compare a player's opportunity with his fantasy production. A least-squares regression line describes the relationship between the opportunity index and current scoring among the plotted players at each position. Potential is the fitted scoring value minus the player's current scoring average, also known as the negative of the player's residual.</p>
+<div class="potential-formula">Potential = fitted PPR per game - current PPR per game</div>
+<p>Players below the league regression line were given positive potential, while players above it were given negative potential. The theory was that players producing less than their opportunity would suggest may improve, while players producing considerably more may decline.</p>
+<p>For example, a player averaging 10 points whose position on the line corresponds to 13 would have +3 potential, meaning there is a gap of 3 points between his current production and his expected production based on the league-average regression line.</p>
+<p>The Most Potential player on each chart has the highest potential score, and the Least Potential player has the lowest potential score.</p>
+<h3>How the Results Were Evaluated</h3>
+<p>Each eligible chart selection was compared with scoring in the next three scheduled games of the player's cutoff team. A window is one player evaluated from one chart, so the same player can appear in several windows. Improvement means the later average exceeded the average at publication; decline means it was lower. Ties do not count as a correct change.</p>
+<p>Appearance-based averages use games with recorded player statistics. Team-game measures also include games without a later player appearance, counting those as zero. Byes do not count as games, and windows without three remaining regular-season games or the required same-team follow-up are excluded from the primary three-game test.</p>
+<p>The following results use average PPR points per recorded appearance unless a team-game measure is specifically stated. This review was completed after the season, using the selections that had already appeared on the published charts. The random player baseline shows how often you’d get the same outcome by picking a player from the chart at random.</p>
+</section>
+
+<section class="position-section" aria-labelledby="wr">
+<h2 id="wr">Wide Receivers</h2>
+<h3 id="wr-method">Methodology and Definitions</h3>
+<p>WOPR, or Weighted Opportunity Rating, combines a receiver's target share and air-yards share. Target share measures how many of a team's pass attempts are directed toward the receiver. Air-yards share measures how much of the team's intended receiving distance belongs to him. Combining the two provides a way to evaluate the opportunity the receiver has received, rather than relying only on the yards or touchdowns he has produced.</p>
+<div class="potential-formula">WOPR = 1.5 × target share + 0.7 × air-yards share<br>Chart X Axis = 100 × WOPR × selected week / recorded player games</div>
+<p>Through the first season of forward testing, 2025-26, the model showed promising results, which can be found in the <a href="#wr-results">Year-one Results</a> section of this article. In the offseason, I worked to improve the volume-based metric that was used for receivers, slightly modifying WOPR to make it a better representation of a player's per-game opportunity.</p>
+<section class="potential-supported" id="wr-results">
+<h3>Year-One Results</h3><div aria-label="Year-one WR quick facts" class="stat-row">
+<div class="stat-card"><span class="stat-value">83.3%</span><span class="stat-label">Most Potential picks improved</span><span class="potential-stat-detail">10 of 12 weekly selections increased their PPR/game.</span></div>
+<div class="stat-card green"><span class="stat-value">91.7%</span><span class="stat-label">Least Potential picks declined</span><span class="potential-stat-detail">11 of 12 weekly selections decreased their PPR/game.</span></div>
+</div><div class="potential-stat-group-label">Year-one Quick Facts</div>
+<h4 id="wr-examples">Notable Individual Predictions From the 2025-26 Season</h4>
+<div class="potential-support-layout"><div class="potential-support-copy">
+
+<div class="potential-example"><h4>A.J. Brown: Most Potential after Week 11</h4><p>Brown averaged 11.30 PPR points per appearance when selected. His later three-game average was 25.40, an increase of 14.10 points. He totalled three Most Potential selections throughout the season, the most of any player.</p></div>
+<div class="potential-example"><h4>Jordan Addison: Least Potential after Week 7</h4><p>Addison's average at the time of selection was 17.43 points, which then sharply declined to 8.83. The decline of 8.60 points followed the direction identified by the chart. This is an example of negative potential correctly preceding a substantial decline.</p></div>
+<div class="potential-example"><h4>Jerry Jeudy: Most Potential after Week 10</h4><p>Jeudy was averaging 7.50 points when selected, but averaged 4.53 in the follow-up, a decline of 2.97. The selection was incorrect despite a positive potential score, and was one of the model's only severe misses of the season.</p></div>
+</div></div>
+<h4>Overall Findings</h4>
+<div class="potential-support-layout"><div class="potential-support-copy">
+
+<p>The original WR charts were published after Weeks 3 through 16 of the 2025 regular season.</p>
+
+<h4 class="potential-result-title">The Published Superlatives</h4>
+<div class="potential-legend"><span><i></i>Published selection</span><span><i class="potential-baseline-key"></i>Random-player baseline</span></div>
+<div class="potential-comparison"><div class="potential-comparison-label"><strong>Most Potential</strong><span>Scoring increased</span></div><div class="potential-bar-row"><span>Selection</span><div class="potential-bar-track"><span class="potential-bar-fill" style="width:83.3%"></span></div><span class="potential-bar-number">83.3%</span></div><div class="potential-bar-row"><span>Baseline</span><div class="potential-bar-track"><span class="potential-bar-fill baseline" style="width:41%"></span></div><span class="potential-bar-number">41.0%</span></div></div>
+<div class="potential-comparison"><div class="potential-comparison-label"><strong>Least Potential</strong><span>Scoring declined</span></div><div class="potential-bar-row"><span>Selection</span><div class="potential-bar-track"><span class="potential-bar-fill" style="width:91.7%"></span></div><span class="potential-bar-number">91.7%</span></div><div class="potential-bar-row"><span>Baseline</span><div class="potential-bar-track"><span class="potential-bar-fill baseline" style="width:54.3%"></span></div><span class="potential-bar-number">54.3%</span></div></div>
+<p>Of the 12 Most Potential selections, six improved by at least 2 PPR points per appearance. Of the 12 Least Potential selections, 11 declined by at least 2 points. The mean changes were +3.39 and -7.09 points, respectively. These windows include repeat selections of the same players.</p>
+</div></div>
+</section>
+<h3 id="wr-limitations">Conclusions and Limitations</h3>
+<p>The first year of forward testing for the Wide Receiver Potential Chart shows promising results, with most and least potential selections strongly beating out the random player baseline. While misses are somewhat inevitable when running a model for the duration of an 18-week season, the potential charts served as a relatively consistent and strong indicator of wide receiver regressions and improvements.</p>
+<p>Furthermore, a correctly predicted decline does not necessarily mean that the receiver stopped being productive: the Least Potential selections still averaged 13.42 later points per appearance. That figure is a large stepdown from the typical performance of selected players, but is still the production of a serviceable fantasy player.</p>
+</section>
+
+<section class="position-section" aria-labelledby="rb">
+<h2 id="rb">Running Backs</h2>
+<h3 id="rb-method">Methodology and Definitions</h3>
+<p>A running back's involvement cannot be evaluated through carries alone, as targets contribute to fantasy scoring through both receptions and receiving yards. The original Volume Per Game Index therefore combined carries and targets with a weighted touchdown term. The formula used for these charts is shown below.</p>
+<div class="potential-formula">Volume Per Game Index (Chart X Axis) = (targets + carries + 4.5 × total touchdowns) / recorded player games</div>
+<p>The touchdown term reflects a component of production that is especially important to a running back's fantasy scoring. However, touchdowns also directly contribute to the scoring being plotted on the vertical axis. The index therefore combines opportunity and realized production, rather than measuring workload alone. Air yards are not part of this original formula.</p>
+<p>The <a href="#rb-results">first-year results</a> show that the least potential selections were much more successful than the most potential selections, differing from the wide receiver charts where both were equally successful. No changes were made to the methodology over the offseason, though I am searching for a solution to the poor improvement predictability numbers.</p>
+<section class="potential-supported" id="rb-results">
+<h3>Year-One Results</h3><div aria-label="Published RB selection results" class="stat-row">
+<div class="stat-card"><span class="stat-value">22.2%</span><span class="stat-label">Most Potential improved</span><span class="potential-stat-detail">2 of 9 selections</span></div>
+<div class="stat-card green"><span class="stat-value">88.9%</span><span class="stat-label">Least Potential declined</span><span class="potential-stat-detail">8 of 9 selections</span></div>
+</div><div class="potential-stat-group-label">Year-one Quick Facts</div>
+<h4 id="rb-examples">Notable Individual Predictions From the 2025-26 Season</h4>
+<div class="potential-support-layout"><div class="potential-support-copy">
+
+<div class="potential-example"><h4>Saquon Barkley: Most Potential after Week 7</h4><p>Barkley averaged 13.49 PPR points per appearance when selected. His later three-game average was 18.83, an increase of approximately 5.35 points using the unrounded values. This was a successful rebound selection, but it was one of only two successful Most Potential windows.</p></div>
+<div class="potential-example"><h4>Quinshon Judkins: Repeated Most Potential Selections</h4><p>Judkins was selected on eight consecutive charts after Weeks 8 through 15. He improved in only one of those follow-up windows, and that improvement was 1.44 points per appearance. The repeated selections had a large impact on the overall rebound result and show that a positive gap can persist without a corresponding increase in scoring.</p></div>
+<div class="potential-example"><h4>Jonathan Taylor: Least Potential after Week 10</h4><p>Taylor was averaging 27.39 points when selected, while his later average was 11.70. His decline of 15.69 points followed the direction identified by the chart.</p></div>
+<div class="potential-example"><h4>Christian McCaffrey: Highest Volume</h4><p>All nine evaluated Highest Volume selections were McCaffrey. He remained in the future scoring top five in each window and averaged 24.43 later points per appearance across those selections. This was a strong result for his season, but the repeated selections do not show that the same outcome would occur across nine different running backs.</p></div>
+</div></div>
+<h4>Overall Findings</h4>
+<div class="potential-support-layout"><div class="potential-support-copy">
+
+<p>The original RB charts were published after Weeks 7 through 16 of the 2025 regular season.</p>
+
+<h4 class="potential-result-title">The Published Superlatives</h4>
+<div class="potential-legend"><span><i></i>Published selection</span><span><i class="potential-baseline-key"></i>Random-player baseline</span></div>
+<div class="potential-comparison"><div class="potential-comparison-label"><strong>Most Potential</strong><span>Scoring increased</span></div><div class="potential-bar-row"><span>Selection</span><div class="potential-bar-track"><span class="potential-bar-fill" style="width:22.2%"></span></div><span class="potential-bar-number">22.2%</span></div><div class="potential-bar-row"><span>Baseline</span><div class="potential-bar-track"><span class="potential-bar-fill baseline" style="width:46.8%"></span></div><span class="potential-bar-number">46.8%</span></div></div>
+<div class="potential-comparison"><div class="potential-comparison-label"><strong>Least Potential</strong><span>Scoring declined</span></div><div class="potential-bar-row"><span>Selection</span><div class="potential-bar-track"><span class="potential-bar-fill" style="width:88.9%"></span></div><span class="potential-bar-number">88.9%</span></div><div class="potential-bar-row"><span>Baseline</span><div class="potential-bar-track"><span class="potential-bar-fill baseline" style="width:53.2%"></span></div><span class="potential-bar-number">53.2%</span></div></div>
+<p>Only one Most Potential selection improved by at least 2 PPR points per appearance, while seven Least Potential selections declined by at least 2 points. Mean changes were -1.68 and -7.79 points, respectively. </p>
+</div></div>
+</section>
+<h3 id="rb-limitations">Conclusions and Limitations</h3>
+<p>The first year provides stronger support for the published decline warnings than for the rebound calls. Through the 2025-26 season, the model did an outstanding job of predicting running back declines. However, the Most Potential selections improved less frequently than their random-player baseline.</p>
+<p>The index includes touchdowns, and a change in touchdown frequency can affect both the index and scoring. Injuries, changes in the backfield, and changes in offensive role can also alter production in ways the line does not account for. The fitted relationship describes the current dataset; it does not establish that a player's efficiency will return to the league relationship.</p>
+</section>
+
+<section class="position-section" aria-labelledby="te">
+<h2 id="te">Tight Ends</h2>
+<h3 id="te-method">Methodology and Definitions</h3>
+<p>The same WOPR-based metric used for wide receivers was applied to tight ends. WOPR, or Weighted Opportunity Rating, combines a tight end's target share and air-yards share.</p>
+<p>Combining the two provides a way to evaluate the opportunity the tight end has received, rather than relying only on the yards or touchdowns he has produced.</p>
+<div class="potential-formula">WOPR = 1.5 × target share + 0.7 × air-yards share<br>Chart X Axis = 100 × WOPR × selected week / recorded player games</div>
+<h3 id="te-limitations">Conclusions and Limitations</h3>
+<p>The model has not yet been evaluated over a full season for tight ends, though its wide-receiver counterpart shows promising potential for the concept to be successfully applied to tight ends as well.</p>
+</section>
+
+<section class="shared-section shared-conclusion">
+<h2 id="limitations">Conclusions and Limitations</h2>
+<p>The first year of forward testing showed promising results, particularly in predicting declines in fantasy production. The success of the model in predicting improvements varied by position. I have continued to evaluate the charts throughout the 2026-27 season.</p>
+<p><strong>It is important to note the following limitations with this project:</strong></p>
+<p>The chart cannot fully account for injuries, changes in quarterback play, or changes in a player's role. The fitted line describes scoring and opportunity from the same period, so a large gap is not proof that the gap will disappear.</p>
+</section>
+
+<section class="combined-albums" aria-labelledby="season-album" data-combined-albums>
+  <h2 id="season-album">2026–27 album</h2>
+  <div class="position-tabs" role="tablist" aria-label="Choose player position" hidden>
+    <button id="tab-wr" type="button" role="tab" aria-controls="album-wr" aria-selected="true" tabindex="0" data-position-tab="WR">WR</button>
+    <button id="tab-rb" type="button" role="tab" aria-controls="album-rb" aria-selected="false" tabindex="-1" data-position-tab="RB">RB</button>
+    <button id="tab-te" type="button" role="tab" aria-controls="album-te" aria-selected="false" tabindex="-1" data-position-tab="TE">TE</button>
+  </div>
+  <section id="album-wr" class="draft-album-panel" role="tabpanel" aria-labelledby="tab-wr">
+    {% include potential-album.html position='WR' id='combined-wr-album' heading_tag='h3' %}
+  </section>
+  <section id="album-rb" class="draft-album-panel" role="tabpanel" aria-labelledby="tab-rb">
+    {% include potential-album.html position='RB' id='combined-rb-album' heading_tag='h3' %}
+  </section>
+  <section id="album-te" class="draft-album-panel" role="tabpanel" aria-labelledby="tab-te">
+    {% include potential-album.html position='TE' id='combined-te-album' heading_tag='h3' %}
+  </section>
+  <p class="potential-archive-note">Browse all WR, RB, and TE seasons in the <a href="{{ '/charts/' | relative_url }}">Potential Chart Archive</a>.</p>
+</section>
+</article>
+</div>

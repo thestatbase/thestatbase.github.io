@@ -129,3 +129,42 @@
   close.addEventListener('click', function () { dialog.close(); });
   dialog.addEventListener('click', function (event) { if (event.target === dialog) { var box = dialog.getBoundingClientRect(); if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close(); } });
 }());
+
+(function () {
+  'use strict';
+  var section = document.querySelector('[data-combined-albums]');
+  if (!section) return;
+  var tablist = section.querySelector('[role="tablist"]');
+  var tabs = Array.from(tablist.querySelectorAll('[data-position-tab]'));
+  function choose(tab) {
+    tabs.forEach(function (button) {
+      var active = button === tab;
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+      var panel = document.getElementById(button.getAttribute('aria-controls'));
+      panel.hidden = !active;
+      if (!active) {
+        panel.querySelectorAll('[data-album-play][aria-pressed="true"]').forEach(function (play) { play.click(); });
+      } else {
+        panel.querySelectorAll('iframe').forEach(function (frame) {
+          if (frame.contentWindow) frame.contentWindow.postMessage({type:'statbase:resize'}, '*');
+        });
+      }
+    });
+  }
+  tabs.forEach(function (button, index) {
+    button.addEventListener('click', function () { choose(button); });
+    button.addEventListener('keydown', function (event) {
+      if (['ArrowLeft','ArrowRight','Home','End'].indexOf(event.key) === -1) return;
+      event.preventDefault();
+      var next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      choose(tabs[next]); tabs[next].focus();
+    });
+  });
+  var initial = tabs.find(function (tab) { return tab.getAttribute('aria-selected') === 'true'; }) || tabs[0];
+  choose(initial); tablist.hidden = false;
+  var toc = document.querySelector('.combined-toc');
+  if (toc) toc.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () { if (window.innerWidth < 900) toc.open = false; });
+  });
+}());
