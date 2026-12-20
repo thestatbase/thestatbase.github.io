@@ -17,6 +17,7 @@
     var timer;
     var states = {};
     var bounds = {};
+    var boundsRequested = {};
     var activeSeason = seasonIndex;
     var currentChart;
     var frameReady = false;
@@ -65,12 +66,17 @@
       if (event.data.week !== currentChart.week) return;
       if (event.origin !== location.origin && event.origin !== 'null') return;
       if (!frameReady) { frameReady = true; sendConfig(true); }
+      loadBounds(activeSeason);
       var height = event.data.height;
       if (Number.isFinite(height) && height > 100 && height < 6000) frame.style.height = (height + 2) + 'px';
       if (event.data.configured) states[activeSeason] = event.data.state;
     });
-    // Retain one common axis range per position and season as weeks are added.
-    seasons.forEach(function (season, si) {
+    // Request the common axis range only once this album has reported a
+    // loaded chart. A combined page can contain several unopened albums.
+    function loadBounds(si) {
+      if (boundsRequested[si]) return;
+      boundsRequested[si] = true;
+      var season = seasons[si];
       Promise.all(season.weeks.map(function (chart) {
         return fetch(chart.url).then(function (response) { if (!response.ok) throw new Error('Chart unavailable'); return response.text(); })
           .then(function (html) {
@@ -81,7 +87,7 @@
         bounds[si] = {xmin: Math.min.apply(null, charts.map(function (c) { return c.xmin; })), xmax: Math.max.apply(null, charts.map(function (c) { return c.xmax; })), ymin: Math.min.apply(null, charts.map(function (c) { return c.ymin; })), ymax: Math.max.apply(null, charts.map(function (c) { return c.ymax; }))};
         if (si === seasonIndex) sendConfig(false);
       }).catch(function () { /* Each original chart remains usable if preloading fails. */ });
-    });
+    }
     seasonInput.addEventListener('change', function () {
       stop();
       seasonIndex = Number(seasonInput.value);
